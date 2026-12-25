@@ -41,3 +41,6 @@ Neon Space Shooter is a 2D arcade shooter where you pilot a glowing ship through
 ### ▶️ How to Run
 pip install pygame-ce
 python neon_space_shooter.py
+
+## 👤 Author
+Shahriyar Tandis | شهریار تندیس
